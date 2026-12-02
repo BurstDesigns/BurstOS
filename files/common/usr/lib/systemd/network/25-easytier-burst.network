@@ -1,0 +1,6 @@
+[Match]
+Name=easytier-burst
+
+[Network]
+DNS=100.100.100.101
+DNSDomain=burst.lan
