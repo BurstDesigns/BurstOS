@@ -2,4 +2,8 @@
 # tile,scroller,grid,deck,monocle,center_tile,vertical_tile,vertical_scroller
 [[rule.tag_rule]]
 id = "*"
-layout_name = title
+layout_name = tile
+
+[[rule.window_rule]]
+is_term=1
+app_id="com.mitchellh.ghostty"

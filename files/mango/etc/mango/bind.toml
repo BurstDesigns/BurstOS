@@ -42,7 +42,7 @@
 # "SUPER+i"         = "minimized,"
 "SUPER+o" = "toggleoverlay,"
 # SUPER+SHIFT,I,restore_minimized
-"ALT+z" = "toggle_scratchpad"
+# "ALT+z" = "toggle_scratchpad"
 
 # groups
 "SUPER+SHIFT+i" = "groupjoin,right"
@@ -61,6 +61,10 @@
 # switch layout
 "SUPER+space" = "switch_layout"
 
+# Master layout settings
+"SUPER+period" = "incnmaster,+1"
+"SUPER+comma"  = "incnmaster,-1"
+
 # tag switch
 # SUPER,Left,viewtoleft,0
 # CTRL,Left,viewtoleft_have_client,0
@@ -78,6 +82,7 @@
 "SUPER+7" = "view,7"
 "SUPER+8" = "view,8"
 "SUPER+9" = "view,9"
+"SUPER+0" = "toggle_special_tag"
 
 # tag: move client to the tag and focus it
 # tagsilent: move client to the tag and not focus it
@@ -90,12 +95,13 @@
 "SUPER+Shift+7" = "tag,7"
 "SUPER+Shift+8" = "tag,8"
 "SUPER+Shift+9" = "tag,9"
+"SUPER+Shift+0" = "tag_special_silent"
 
 # monitor switch
-"ALT+SHIFT+Left"  = "focusmon,left"
-"ALT+SHIFT+Right" = "focusmon,righ"
-"SUPER+ALT+Left"  = "tagmon,left"
-"SUPER+ALT+Right" = "tagmon,right"
+# "ALT+SHIFT+Left"  = "focusmon,left"
+# "ALT+SHIFT+Right" = "focusmon,righ"
+# "SUPER+ALT+Left"  = "tagmon,left"
+# "SUPER+ALT+Right" = "tagmon,right"
 
 # gaps
 # ALT+SHIFT,X,incgaps,1
@@ -130,7 +136,7 @@
 # Gesture Bindings
 [gesturebind.default]
 "NONE+Left+3" =  "focusdir,left"
-"NONE+Right+3" = "focusdir,ri"
+"NONE+Right+3" = "focusdir,right"
 "NONE+Up+3"    = "focusdir,up"
 "NONE+Down+3"  = "focusdir,down"
 "NONE+Right+4" = "viewprev_have_client"
